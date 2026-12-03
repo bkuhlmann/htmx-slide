@@ -109,7 +109,7 @@ To use, add a top-level element (`section` in this case) where you enable the `s
          data-direction="backward"
          hx-get="_five.html"
          hx-trigger="click, keyup[key == 'ArrowLeft'] from:body"
-         hx-push_url="true">
+         hx-push-url="true">
         Previous
       </a>
 
@@ -120,7 +120,7 @@ To use, add a top-level element (`section` in this case) where you enable the `s
          data-direction="forward"
          hx-get="_two.html"
          hx-trigger="click, keyup[key == 'ArrowRight'] from:body"
-         hx-push_url="true">
+         hx-push-url="true">
         Next
       </a>
 
@@ -143,7 +143,7 @@ The above is the minimum to load the extension, the initial slide, and navigate 
 ** `data-direction` (required): Ensures this extension knows which direction to transition the slide. Valid values are: `forward` or `backward`.
 ** `hx-get` (required): Requests the next slide.
 ** `hx-trigger`(required): Triggers the action. Feel free to customize keyboard short behavior as desired.
-** `hx-push_url` (optional): Ensures your browser history is updated so back and forward navigation works.
+** `hx-push-url` (optional): Ensures your browser history is updated so back and forward navigation works.
 * `data-fullscreen-trigger` (optional): Triggers full screen mode. The value is meant to be empty and any value supplied is ignored. You can, optionally, add a `data-fullscreen-target` with any valid CSS selector in case you want to target a different element for full screen. The default is: `.viewport`.
 
 When building your implementation, the above shows the initial page to render. All subsequent pages only need to be HTML partials which have the elements shown in the `.container` as those are the only elements that need to change upon each HTTP GET request.
@@ -301,7 +301,7 @@ You are not limited to previous and next actions as mentioned earlier because yo
        data-direction="backward"
        hx-get="_five.html"
        hx-trigger="click, keyup[key == 'ArrowLeft'] from:body"
-       hx-push_url="true">
+       hx-push-url="true">
       Previous
     </a>
 
@@ -312,7 +312,7 @@ You are not limited to previous and next actions as mentioned earlier because yo
        data-direction="forward"
        hx-get="_two.html"
        hx-trigger="click, keyup[key == 'ArrowRight'] from:body"
-       hx-push_url="true">
+       hx-push-url="true">
       Next
     </a>
 
@@ -321,7 +321,7 @@ You are not limited to previous and next actions as mentioned earlier because yo
        data-direction="backward"
        hx-get="_one.html"
        hx-trigger="click, keyup[event.code == 'BracketLeft'] from:body"
-       hx-push_url="true">
+       hx-push-url="true">
       First
     </a>
 
@@ -332,7 +332,7 @@ You are not limited to previous and next actions as mentioned earlier because yo
        data-direction="forward"
        hx-get="_five.html"
        hx-trigger="click, keyup[event.code == 'BracketRight'] from:body"
-       hx-push_url="true">
+       hx-push-url="true">
       Last
     </a>
   </div>
